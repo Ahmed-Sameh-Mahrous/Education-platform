@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EduAI - تسجيل الطالب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📚 EduAI</h1>
+        <h2>تسجيل بيانات الطالب</h2>
+
+        <form id="registerForm">
+            <label>اسم الطالب:</label>
+            <input type="text" id="name" required>
+
+            <label>نوع المدرسة:</label>
+            <select id="school_type">
+                <option value="حكومية">حكومية</option>
+                <option value="خاصة">خاصة</option>
+                <option value="لغات">لغات</option>
+            </select>
+
+            <label>هل تاخذ دروس خصوصية؟</label>
+            <select id="has_lessons">
+                <option value="0">لا</option>
+                <option value="1">نعم</option>
+            </select>
+
+            <label>المواد التي تأخذ فيها دروس (افصل بفاصلة):</label>
+            <input type="text" id="lessons_subjects" placeholder="مثال: رياضيات, فيزياء">
+
+            <label>جدول الامتحان (نص):</label>
+            <input type="text" id="exam_schedule" placeholder="مثال: 1/6 رياضيات, 3/6 لغة عربية">
+
+            <button type="submit">تسجيل</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

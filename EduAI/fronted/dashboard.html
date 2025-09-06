@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة الطالب - EduAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎯 لوحة الطالب</h1>
+        <div id="videos">
+            <h2>📺 الفيديوهات المقترحة</h2>
+            <ul id="videoList"></ul>
+        </div>
+
+        <div id="exams">
+            <h2>📝 الامتحانات المتاحة</h2>
+            <button onclick="startExam(1)">امتحان الرياضيات</button>
+            <button onclick="startExam(2)">امتحان اللغة العربية</button>
+        </div>
+
+        <div id="reports">
+            <h2>📊 تقرير الأداء</h2>
+            <a href="report.html">عرض التقرير</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
